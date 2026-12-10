@@ -3,86 +3,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dean Tongkumvong's Portfolio</title>
+    <title>Dean Tongkumvong Portfolio</title>
     <style>
+        /* Styles for the portfolio page */
         body {
             font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f0f0f0;
+            background-color: #f2f2f2;
         }
-        
+
         .container {
             max-width: 800px;
             margin: 40px auto;
             padding: 20px;
-            background-color: #ffffff;
+            background-color: #fff;
+            border: 1px solid #ddd;
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
         }
-        
+
         .header {
-            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
             margin-bottom: 20px;
         }
-        
+
         .header h1 {
-            font-size: 36px;
-            color: #333333;
-            margin-bottom: 10px;
+            color: #333;
+            font-size: 24px;
+            margin: 0;
         }
-        
-        .bio {
-            font-size: 16px;
-            color: #666666;
-            margin-bottom: 20px;
+
+        .header a {
+            color: #337ab7;
+            text-decoration: none;
         }
-        
-        .final-project {
+
+        .header a:hover {
+            color: #23527c;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #333;
             font-size: 18px;
-            color: #333333;
-            margin-bottom: 20px;
+            margin: 0;
         }
-        
+
+        .section p {
+            color: #666;
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .final-project {
+            background-color: #f7f7f7;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+
+        .final-project h3 {
+            color: #337ab7;
+            font-size: 18px;
+            margin: 0;
+        }
+
+        .final-project a {
+            color: #337ab7;
+            text-decoration: none;
+        }
+
+        .final-project a:hover {
+            color: #23527c;
+        }
+
         .weekly-work {
-            font-size: 16px;
-            color: #666666;
-            margin-bottom: 20px;
+            background-color: #f7f7f7;
+            padding: 20px;
+            border: 1px solid #ddd;
         }
-        
+
+        .weekly-work h3 {
+            color: #337ab7;
+            font-size: 18px;
+            margin: 0;
+        }
+
         .weekly-work ul {
             list-style: none;
             padding: 0;
             margin: 0;
         }
-        
+
         .weekly-work li {
             margin-bottom: 10px;
         }
-        
+
         .weekly-work a {
+            color: #337ab7;
             text-decoration: none;
-            color: #333333;
         }
-        
+
         .weekly-work a:hover {
-            color: #666666;
+            color: #23527c;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <h1>Dean Tongkumvong's Portfolio</h1>
+            <h1>Dean Tongkumvong Portfolio</h1>
+            <a href="mailto:dtongkumvong@ucr.edu">dtongkumvong@ucr.edu</a>
         </div>
-        <p class="bio">Hello! I am Dean, a first year college student at UC Riverside. My website is made to showcase some projects I made during a class I took for my honors program that taught me how to make both physical and digital media whether it is sewing, 3D printing, or coding stories. I hope you enjoy everything I have made!</p>
-        <div class="final-project">
-            Our final project was a complex story following our main character getting ready for a date. We combined our skills from Twine and using local AI engines to create a story that could only work if you progressed in the correct chronological order. We attempted many times since Twine was still roughly new to us, but in the end we got the story to progress in the way we wanted it to.
+        <p>Hello! I am Dean, a first year college student at UC Riverside. My website is made to showcase some projects I made during a class I took for my honors program that taught me how to make both physical and digital media whether it is sewing, 3D printing, or coding stories. I hope you enjoy everything I have made!</p>
+        <div class="section">
+            <h2>Final Project</h2>
+            <p>We combined our skills from Twine and using local AI engines to create a complex story following our main character getting ready for a date. In our project, we wanted to create a story that could only work if you progressed in the correct chronological order. We attempted many times since Twine was still roughly new to us, but in the end we got the story to progress in the way we wanted it to.</p>
+            <div class="final-project">
+                <h3>Final Twine and Llama AI Project</h3>
+                <a href="https://achen683-hash.github.io/Arissa-Cheng-HNPG018-Final-Portfolio/final-project-game.html">View Project</a>
+            </div>
         </div>
-        <div class="weekly-work">
+        <div class="section">
             <h2>Weekly Work</h2>
             <ul>
-                <li><a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-3-3d-printing-dtong018">Marill (Pokémon) 3D Print</a> — Here is the Blender file and everything I used to make my 3D print</li>
-                <li><a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-1-design-and-textil-dtong018/tree/main">Pochacco (Sanrio) Wood engraving</a> — Here is the Inkscape file I used to engrave the layers I made to create a layered wood engraving of one of my favorite cartoon characters</li>
+                <li>
+                    <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-3-3d-printing-dtong018">
+                        <span class="project-link">Marill (Pokémon) 3D Print</span>
+                    </a>
+                    <p>Here is the blender file and everything I used to make my 3D print.</p>
+                </li>
+                <li>
+                    <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-1-design-and-textil-dtong018/tree/main">
+                        <span class="project-link">Pochacco (Sanrio) Wood engraving</span>
+                    </a>
+                    <p>Here is the inkscape file I used to engrave the layers I made to create a layered wood engraving of one of my favorite cartoon characters.</p>
+                </li>
             </ul>
         </div>
     </div>
